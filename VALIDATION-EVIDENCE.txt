@@ -1,0 +1,18 @@
+Python 3.13.5
+SQLite 3.46.1
+test_ac01_borrow (test_tracker.AcceptanceTests.test_ac01_borrow) ... ok
+test_ac02_duplicate (test_tracker.AcceptanceTests.test_ac02_duplicate) ... ok
+test_ac03_return_and_reborrow (test_tracker.AcceptanceTests.test_ac03_return_and_reborrow) ... ok
+test_ac04_unknown_return (test_tracker.AcceptanceTests.test_ac04_unknown_return) ... ok
+test_ac05_validation (test_tracker.AcceptanceTests.test_ac05_validation) ... ok
+test_ac06_persistence_and_order (test_tracker.AcceptanceTests.test_ac06_persistence_and_order) ... ok
+test_boundaries_and_unicode (test_validation.EdgeTests.test_boundaries_and_unicode) ... ok
+test_empty_and_repeat_return (test_validation.EdgeTests.test_empty_and_repeat_return) ... ok
+test_multiple_copies_one_member (test_validation.EdgeTests.test_multiple_copies_one_member) ... ok
+test_sample_workflow (test_validation.EdgeTests.test_sample_workflow) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 22.888s
+
+OK
+Syntax compilation exit: 0
