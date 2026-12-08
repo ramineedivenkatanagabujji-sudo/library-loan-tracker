@@ -1,0 +1,11 @@
+test_ac01_borrow (test_tracker.AcceptanceTests.test_ac01_borrow) ... ok
+test_ac02_duplicate (test_tracker.AcceptanceTests.test_ac02_duplicate) ... ok
+test_ac03_return_and_reborrow (test_tracker.AcceptanceTests.test_ac03_return_and_reborrow) ... ok
+test_ac04_unknown_return (test_tracker.AcceptanceTests.test_ac04_unknown_return) ... ok
+test_ac05_validation (test_tracker.AcceptanceTests.test_ac05_validation) ... ok
+test_ac06_persistence_and_order (test_tracker.AcceptanceTests.test_ac06_persistence_and_order) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 23.463s
+
+OK

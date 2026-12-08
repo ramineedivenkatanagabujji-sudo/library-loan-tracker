@@ -1,0 +1,2 @@
+Python 3.13.5
+SQLite 3.46.1
